@@ -1,0 +1,19 @@
+# Built programs (make all / make test)
+/hello
+/mkfs
+/myfs
+/fsck
+/test_alloc
+/test_dir
+/test_file
+/test_trunc
+/test_rm
+/test_rename
+/test_fsck
+*.o
+
+# Study guide (personal notes, not part of the project)
+/docs/
+
+# Disk images (the Makefile and scripts keep theirs in $HOME, but just in case)
+*.img
